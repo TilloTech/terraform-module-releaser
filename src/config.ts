@@ -101,6 +101,8 @@ function initializeConfig(): Config {
     info(`Tag Directory Separator: ${configInstance.tagDirectorySeparator}`);
     info(`Use Version Prefix: ${configInstance.useVersionPrefix}`);
     info(`Module Ref Mode: ${configInstance.moduleRefMode}`);
+    info(`Strip Terraform Provider Prefix: ${configInstance.stripTerraformProviderPrefix}`);
+    info(`Include Ancestor Directories: ${configInstance.includeAncestorDirectories}`);
 
     return configInstance;
   } finally {
